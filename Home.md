@@ -1,0 +1,1 @@
+Make sure you click the Browser Action Icon, then OK, before the first usage.
